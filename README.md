@@ -1,7 +1,8 @@
 # BrickBeat
 
-**A lightweight native metronome for TrimUI Brick Pro.**
 
+
+**A lightweight native metronome for TrimUI Brick Pro.**
 BrickBeat turns a handheld gaming device into a dedicated tool for music practice. It is designed around physical controls, a responsive interface, and offline use.
 
 ## Features
