@@ -1,6 +1,6 @@
 # Asset review for a public BrickBeat release
 
-The local development backup at `F:\Gameport\Apps\Metronome.7z` includes an `assets/mixer/PROVENANCE.txt` notice indicating that some standalone Advanced Mixer WAVs came from a user-provided archive identified as **Production Music Live — Melodic Techno Vol.1 — Drum Sample Pack**.
+A private BrickBeat development backup includes an `assets/mixer/PROVENANCE.txt` notice indicating that some standalone Advanced Mixer WAVs came from a user-provided archive identified as **Production Music Live — Melodic Techno Vol.1 — Drum Sample Pack**.
 
 That private backup explicitly states that redistribution permission **has not been verified** for:
 - `kick_017_clean.wav`
