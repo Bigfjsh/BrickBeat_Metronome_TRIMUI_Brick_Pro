@@ -1,0 +1,30 @@
+# Build outputs and temporary packaging
+/build/
+/dist/
+/out/
+/release-staging/
+*.o
+*.obj
+*.a
+*.so
+*.exe
+*.dll
+*.7z
+*.zip
+*.bundle
+
+# Local application data
+**/logs/
+**/*.log
+**/user_settings.json
+**/*.bak
+**/*.tmp
+
+# Development tooling
+.vs/
+.vscode/
+__pycache__/
+*.pyc
+
+# Do not commit third-party Advanced Mixer WAVs before rights review.
+**/assets/mixer/*.wav
