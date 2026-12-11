@@ -33,15 +33,12 @@ The first public release is in preparation. No public installation package is av
 
 When a release becomes available:
 
-1. Download the application archive from [Releases](../../releases).
-2. Extract the `Metronome` folder into the `Apps` folder on your SD card.
+1. Download cassette-brick.7z.
+2. Extract the `cassette-brick` folder into the `Apps` folder on your SD card.
 3. Safely eject the card, insert it into your Brick Pro, and open **BrickBeat** from the Applications menu.
 
 ## Project status
 
-BrickBeat is under development. Public builds and source code will be added once they are ready for distribution.
+BrickBeat is under development.
 
-## Licensing
-
-A public source-code license has not yet been selected. Third-party assets may have separate licensing requirements.
 
